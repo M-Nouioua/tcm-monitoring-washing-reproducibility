@@ -1,0 +1,18 @@
+{
+ "dataset": "NASA/UC-Berkeley milling",
+ "cuts": 146,
+ "windows": 1460,
+ "features": 48,
+ "conditions": 16,
+ "windows_per_cut": 10,
+ "threshold_mm": 0.45,
+ "majority_baseline": 72.6,
+ "A_window_random": 92.8,
+ "A_sd": 0.4,
+ "B_cut_disjoint": 84.4,
+ "B_sd": 5.2,
+ "C_leave_one_condition_out": 80.3,
+ "C_sd": 11.1,
+ "drop_A_to_C": 12.4,
+ "leakage_inflation_A_to_B": 8.4
+}

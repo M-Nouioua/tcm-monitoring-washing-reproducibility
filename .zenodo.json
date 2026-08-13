@@ -1,0 +1,22 @@
+{
+  "title": "Reproducibility package: Monitoring washing and trustworthy evaluation in tool condition monitoring",
+  "description": "Code, source data, machine-readable results, and the verified bibliographic inventory supporting the review article on 'monitoring washing' and trustworthy evaluation in machine-learning tool condition monitoring. Includes the NASA/UC-Berkeley milling partition-sensitivity experiment (executable script, data and results), the 237-record bibliographic inventory, and the Crossref reference-verification script and report. The manuscript itself is not included.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Nouioua, Mourad",
+      "affiliation": "Interdisciplinary Research Center for Intelligent Manufacturing and Robotics, King Fahd University of Petroleum and Minerals (KFUPM), Dhahran, Saudi Arabia"
+    }
+  ],
+  "keywords": [
+    "tool condition monitoring",
+    "tool wear",
+    "data leakage",
+    "reproducibility",
+    "generalisation",
+    "machine learning",
+    "manufacturing"
+  ]
+}

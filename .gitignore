@@ -1,0 +1,18 @@
+# The manuscript must never be committed to this reproducibility repository.
+*.tex
+*.pdf
+*.bbl
+*.blg
+*.aux
+*.out
+*.toc
+*.synctex.gz
+main.*
+manuscript/
+sections/
+
+# Python / OS cruft
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
